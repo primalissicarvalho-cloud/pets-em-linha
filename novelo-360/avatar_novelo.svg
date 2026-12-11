@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Cachorrinho Novelo de crochê">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff5ed"/><stop offset="1" stop-color="#f4dbe1"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#f5d6aa"/><stop offset="1" stop-color="#d99b68"/>
+    </linearGradient>
+    <pattern id="stitches" width="22" height="20" patternUnits="userSpaceOnUse">
+      <path d="M4 8c2-4 7-4 9 0M14 18c2-4 7-4 9 0" fill="none" stroke="#b87950" stroke-width="1.7" stroke-linecap="round" opacity=".35"/>
+    </pattern>
+    <clipPath id="headClip"><path d="M147 170c-3-50 31-92 72-92 22 0 36 12 45 29 13-19 31-29 53-29 42 0 69 40 64 91 31 22 49 59 49 103 0 88-74 151-174 151S82 361 82 273c0-44 23-82 65-103Z"/></clipPath>
+  </defs>
+  <circle cx="256" cy="256" r="248" fill="url(#bg)"/>
+  <ellipse cx="256" cy="424" rx="126" ry="20" fill="#8d5c6c" opacity=".12"/>
+  <path d="M149 172C102 127 98 71 131 61c35-11 74 32 87 84Z" fill="#a96c50"/>
+  <path d="M363 172c46-45 51-101 17-111-35-11-74 32-87 84Z" fill="#a96c50"/>
+  <path d="M147 170c-3-50 31-92 72-92 22 0 36 12 45 29 13-19 31-29 53-29 42 0 69 40 64 91 31 22 49 59 49 103 0 88-74 151-174 151S82 361 82 273c0-44 23-82 65-103Z" fill="url(#fur)"/>
+  <g clip-path="url(#headClip)" fill="url(#stitches)">
+    <path d="M80 70h360v330H80z"/>
+  </g>
+  <path d="M133 166c-22-24-29-51-20-60 10-10 38 11 57 38" fill="none" stroke="#d59b72" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+  <path d="M379 166c22-24 29-51 20-60-10-10-38 11-57 38" fill="none" stroke="#d59b72" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+  <path d="M167 226c8-13 24-19 39-15M306 211c15-4 31 2 39 15" fill="none" stroke="#805640" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="190" cy="251" rx="12" ry="16" fill="#3e3030"/><ellipse cx="322" cy="251" rx="12" ry="16" fill="#3e3030"/>
+  <circle cx="194" cy="246" r="4" fill="#fff"/><circle cx="326" cy="246" r="4" fill="#fff"/>
+  <ellipse cx="151" cy="285" rx="22" ry="11" fill="#e9949e" opacity=".48"/><ellipse cx="360" cy="285" rx="22" ry="11" fill="#e9949e" opacity=".48"/>
+  <path d="M222 279c7-10 24-10 31 0l-15 16Z" fill="#714546"/>
+  <path d="M238 294c-5 19-28 22-39 9M238 294c5 19 28 22 39 9" fill="none" stroke="#714546" stroke-width="5" stroke-linecap="round"/>
+  <path d="M164 368c23 21 53 31 92 31s69-10 92-31l20 59H144Z" fill="#d987a2"/>
+  <path d="M176 387c36 17 124 17 160 0" fill="none" stroke="#f4bfd0" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>
+  <path d="M256 382c-8-11-26-5-21 8 3 8 21 19 21 19s18-11 21-19c5-13-13-19-21-8Z" fill="#fff0da"/>
+</svg>
